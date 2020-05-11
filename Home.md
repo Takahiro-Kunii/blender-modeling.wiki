@@ -6,17 +6,30 @@
 
 といった2回層が存在する。
 
-|-|Windows|Mac|iOS|Android|Web browser|
+||Windows|macOS|iOS|Android|Web browser|
 |-|-|-|-|-|-|
-|基礎|Direct X/OpenGL|Metal|Metal|Valkan/OpenGL|WebGL|
-|応用|Unity/Unreal|SceneKit/Unity/Unreal|SceneKit/Unity/Unreal|Unity/Unreal|Three.js|
+|基礎|DirectX<br/>OpenGL|Metal|Metal|Vulkan<br/>OpenGL ES|WebGL|
+|応用|Unity<br/>Unreal<br/>-|Unity<br/>Unreal<br/>SceneKit|Unity<br/>Unreal<br/>SceneKit|Unity<br/>Unreal<br/>-|Unity<br/>Unreal<br/>Three.js|
 
 ### GPU
+画面表示を担当するハードウェア。このGPUを操るために基礎フレームワークを利用する。
+基礎フレームワークの他に、GPUメーカごとに提供される、より専用の基礎フレームワーク（nVIDIAのCUDAライブラリ、AMDのAMD APP関連ライブラリ）も存在するが、ここでは取り扱わない。
 
+## 基礎フレームワークが提供する原始的な機能
+- 3頂点で構成される三角形平面の透視図法での表示
+
+### 頂点
+ここでは3つの直交座標系（一般にx, y, z軸と表現）での特定位置
+
+## 応用フレームワークが提供する機能
+- 3Dモデルの階層表現
+- スキニング
+- モーフィング
+- アニメーション
 
 ### blender
 3Dモデルやモーションを作成するツール
 ### 3Dモデル
-3次元の座標で表現される形状と、その表面情報
+3次元座標で表現される形状と、その表面情報
 ### モーション
 3Dモデルが時間に沿ってどのように変化するか示す
